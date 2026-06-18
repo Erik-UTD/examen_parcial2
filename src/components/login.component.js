@@ -67,10 +67,13 @@ class Login extends Component {
               error.response.data.message) ||
             error.message ||
             error.toString();
-
+            console.error("ESTE LOGIN NO VA A FUNCIONAR YA QUE UTILIZA UNA BASE DA DATOS MYSQL");
+            console.info("ALUMNO: Bueno Cao Romero Erik Gabriel 2");
+            console.log("Consulta la configuración del proyecto en https://www.youtube.com/watch?v=tNcWX9qPcCM&quot");
+          
           this.setState({
-            loading: false,
-            message: resMessage
+          loading: false,
+          message: resMessage
           });
         }
       );
